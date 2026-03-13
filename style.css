@@ -1,0 +1,189 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f5fbff;
+color:#333;
+line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#e6f4ff;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#0077cc;
+}
+
+/* NAVIGATION */
+
+nav a{
+text-decoration:none;
+margin-left:20px;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#0077cc;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(to right,#d9f1ff,#f2fbff);
+padding:40px;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero-content h1{
+font-size:40px;
+margin-bottom:20px;
+color:#004a80;
+}
+
+.hero-content p{
+font-size:18px;
+margin-bottom:30px;
+color:#444;
+}
+
+/* BUTTONS */
+
+.buttons{
+margin-top:20px;
+}
+
+.btn{
+background:#0077cc;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:5px;
+margin-right:10px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#005fa3;
+}
+
+.btn2{
+background:white;
+color:#0077cc;
+padding:12px 25px;
+border:2px solid #0077cc;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn2:hover{
+background:#0077cc;
+color:white;
+}
+
+/* SECTIONS */
+
+.section{
+padding:80px 12%;
+text-align:center;
+}
+
+.section h2{
+font-size:32px;
+margin-bottom:20px;
+color:#004a80;
+}
+
+.section p{
+font-size:16px;
+margin-bottom:20px;
+color:#555;
+}
+
+/* LIGHT BACKGROUND SECTIONS */
+
+.light{
+background:#eaf6ff;
+}
+
+/* LOCATION DETAILS */
+
+.location-details{
+margin-top:30px;
+}
+
+.location-details h3{
+color:#0077cc;
+margin-top:15px;
+}
+
+/* GOOGLE MAP */
+
+.map{
+margin-top:30px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+
+footer{
+background:#0077cc;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:10px;
+}
+
+.hero-content h1{
+font-size:30px;
+}
+
+.section{
+padding:60px 8%;
+}
+
+}
